@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Hyunggi Chang&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 3404, Total Commits  (last year) : 1571, Total PRs: 76, Total Issues: 158, Contributed to (last year): 9</desc>
+        <desc id="descId">Total Stars Earned: 3404, Total Commits  (last year) : 1577, Total PRs: 76, Total Issues: 158, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 34.630449672023595;
+        stroke-dashoffset: 34.62158126806508;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >9</text>
+      >8</text>
     </g>
   </g>
     </svg>
